@@ -1,0 +1,340 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "<VISUAL_NAME>",
+  "position": {
+    "x": <POSITION_X>,
+    "y": <POSITION_Y>,
+    "z": <POSITION_Z>,
+    "height": <POSITION_HEIGHT>,
+    "width": <POSITION_WIDTH>,
+    "tabOrder": <TAB_ORDER>
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<COL1_ENTITY>" }
+                  },
+                  "Property": "<COL1_PROPERTY>"
+                }
+              },
+              "queryRef": "<COL1_QUERY_REF>",
+              "nativeQueryRef": "<COL1_NATIVE_REF>"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<COL2_ENTITY>" }
+                  },
+                  "Property": "<COL2_PROPERTY>"
+                }
+              },
+              "queryRef": "<COL2_QUERY_REF>",
+              "nativeQueryRef": "<COL2_NATIVE_REF>"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<COL3_ENTITY>" }
+                  },
+                  "Property": "<COL3_PROPERTY>"
+                }
+              },
+              "queryRef": "<COL3_QUERY_REF>",
+              "nativeQueryRef": "<COL3_NATIVE_REF>"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<STATUS_ENTITY>" }
+                  },
+                  "Property": "<STATUS_PROPERTY>"
+                }
+              },
+              "queryRef": "<STATUS_QUERY_REF>",
+              "nativeQueryRef": "<STATUS_PROPERTY>"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Conditional": {
+                      "Cases": [
+                        {
+                          "Condition": {
+                            "Comparison": {
+                              "ComparisonKind": 0,
+                              "Left": {
+                                "Aggregation": {
+                                  "Expression": {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": { "Entity": "<STATUS_ENTITY>" }
+                                      },
+                                      "Property": "<STATUS_PROPERTY>"
+                                    }
+                                  },
+                                  "Function": 3
+                                }
+                              },
+                              "Right": { "Literal": { "Value": "'Cancelado'" } }
+                            },
+                            "Annotations": {
+                              "PowerBI.SQExprEvaluationKind": 1,
+                              "PowerBI.SQExprTextOperatorOption": 2
+                            }
+                          },
+                          "Value": { "Literal": { "Value": "'#FEF3F2'" } }
+                        },
+                        {
+                          "Condition": {
+                            "Comparison": {
+                              "ComparisonKind": 0,
+                              "Left": {
+                                "Aggregation": {
+                                  "Expression": {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": { "Entity": "<STATUS_ENTITY>" }
+                                      },
+                                      "Property": "<STATUS_PROPERTY>"
+                                    }
+                                  },
+                                  "Function": 3
+                                }
+                              },
+                              "Right": { "Literal": { "Value": "'Concluído'" } }
+                            },
+                            "Annotations": {
+                              "PowerBI.SQExprEvaluationKind": 1,
+                              "PowerBI.SQExprTextOperatorOption": 2
+                            }
+                          },
+                          "Value": { "Literal": { "Value": "'#EBFEF4'" } }
+                        },
+                        {
+                          "Condition": {
+                            "Comparison": {
+                              "ComparisonKind": 0,
+                              "Left": {
+                                "Aggregation": {
+                                  "Expression": {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": { "Entity": "<STATUS_ENTITY>" }
+                                      },
+                                      "Property": "<STATUS_PROPERTY>"
+                                    }
+                                  },
+                                  "Function": 3
+                                }
+                              },
+                              "Right": { "Literal": { "Value": "'Em Andamento'" } }
+                            },
+                            "Annotations": {
+                              "PowerBI.SQExprEvaluationKind": 1,
+                              "PowerBI.SQExprTextOperatorOption": 2
+                            }
+                          },
+                          "Value": { "Literal": { "Value": "'#FFFAEB'" } }
+                        },
+                        {
+                          "Condition": {
+                            "Comparison": {
+                              "ComparisonKind": 0,
+                              "Left": {
+                                "Aggregation": {
+                                  "Expression": {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": { "Entity": "<STATUS_ENTITY>" }
+                                      },
+                                      "Property": "<STATUS_PROPERTY>"
+                                    }
+                                  },
+                                  "Function": 3
+                                }
+                              },
+                              "Right": { "Literal": { "Value": "'Planejado'" } }
+                            },
+                            "Annotations": {
+                              "PowerBI.SQExprEvaluationKind": 1,
+                              "PowerBI.SQExprTextOperatorOption": 2
+                            }
+                          },
+                          "Value": { "Literal": { "Value": "'#EFF8FF'" } }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Conditional": {
+                      "Cases": [
+                        {
+                          "Condition": {
+                            "Comparison": {
+                              "ComparisonKind": 0,
+                              "Left": {
+                                "Aggregation": {
+                                  "Expression": {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": { "Entity": "<STATUS_ENTITY>" }
+                                      },
+                                      "Property": "<STATUS_PROPERTY>"
+                                    }
+                                  },
+                                  "Function": 3
+                                }
+                              },
+                              "Right": { "Literal": { "Value": "'Cancelado'" } }
+                            },
+                            "Annotations": {
+                              "PowerBI.SQExprEvaluationKind": 1,
+                              "PowerBI.SQExprTextOperatorOption": 2
+                            }
+                          },
+                          "Value": { "Literal": { "Value": "'#F04438'" } }
+                        },
+                        {
+                          "Condition": {
+                            "Comparison": {
+                              "ComparisonKind": 0,
+                              "Left": {
+                                "Aggregation": {
+                                  "Expression": {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": { "Entity": "<STATUS_ENTITY>" }
+                                      },
+                                      "Property": "<STATUS_PROPERTY>"
+                                    }
+                                  },
+                                  "Function": 3
+                                }
+                              },
+                              "Right": { "Literal": { "Value": "'Concluído'" } }
+                            },
+                            "Annotations": {
+                              "PowerBI.SQExprEvaluationKind": 1,
+                              "PowerBI.SQExprTextOperatorOption": 2
+                            }
+                          },
+                          "Value": { "Literal": { "Value": "'#039855'" } }
+                        },
+                        {
+                          "Condition": {
+                            "Comparison": {
+                              "ComparisonKind": 0,
+                              "Left": {
+                                "Aggregation": {
+                                  "Expression": {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": { "Entity": "<STATUS_ENTITY>" }
+                                      },
+                                      "Property": "<STATUS_PROPERTY>"
+                                    }
+                                  },
+                                  "Function": 3
+                                }
+                              },
+                              "Right": { "Literal": { "Value": "'Em Andamento'" } }
+                            },
+                            "Annotations": {
+                              "PowerBI.SQExprEvaluationKind": 1,
+                              "PowerBI.SQExprTextOperatorOption": 2
+                            }
+                          },
+                          "Value": { "Literal": { "Value": "'#F79009'" } }
+                        },
+                        {
+                          "Condition": {
+                            "Comparison": {
+                              "ComparisonKind": 0,
+                              "Left": {
+                                "Aggregation": {
+                                  "Expression": {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": { "Entity": "<STATUS_ENTITY>" }
+                                      },
+                                      "Property": "<STATUS_PROPERTY>"
+                                    }
+                                  },
+                                  "Function": 3
+                                }
+                              },
+                              "Right": { "Literal": { "Value": "'Planejado'" } }
+                            },
+                            "Annotations": {
+                              "PowerBI.SQExprEvaluationKind": 1,
+                              "PowerBI.SQExprTextOperatorOption": 2
+                            }
+                          },
+                          "Value": { "Literal": { "Value": "'#1570EF'" } }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              { "dataViewWildcard": { "matchingOption": 1 } }
+            ],
+            "metadata": "<STATUS_QUERY_REF>"
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "alignment": { "expr": { "Literal": { "Value": "'Center'" } } }
+          },
+          "selector": {
+            "metadata": "<STATUS_QUERY_REF>"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": { "expr": { "Literal": { "Value": "<TITLE_TEXT>" } } }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

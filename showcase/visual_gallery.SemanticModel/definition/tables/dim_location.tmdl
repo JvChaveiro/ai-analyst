@@ -1,0 +1,89 @@
+table dim_location
+	lineageTag: 95353f89-78dd-59b2-947d-7c40856d042d
+
+	column location_sk
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		isHidden
+		lineageTag: d0f1872c-27a9-57d5-b095-c49172cce9ca
+		sourceColumn: location_sk
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		summarizeBy: none
+		dataCategory: City
+		lineageTag: 24edc964-4edf-5054-9b7c-58732ab64119
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column state
+		dataType: string
+		summarizeBy: none
+		dataCategory: StateOrProvince
+		lineageTag: fbb031ad-e181-5bbe-b0ce-5102779c3041
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column region_sk
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		isHidden
+		lineageTag: af89dec7-a89e-5e41-ba65-bb6de72e4e7c
+		sourceColumn: region_sk
+
+		annotation SummarizationSetBy = Automatic
+
+	column latitude
+		dataType: double
+		summarizeBy: none
+		dataCategory: Latitude
+		lineageTag: e22746af-37b5-597a-87ab-1a86f91a7a80
+		sourceColumn: latitude
+
+		annotation SummarizationSetBy = Automatic
+
+	column longitude
+		dataType: double
+		summarizeBy: none
+		dataCategory: Longitude
+		lineageTag: 7130f903-044e-50a6-930b-45c187333fb6
+		sourceColumn: longitude
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_location = m
+		mode: import
+		queryGroup: Dimension
+		source =
+				let
+				    Source = #table(
+				        {"location_sk", "city", "state", "region_sk", "latitude", "longitude"},
+				        {
+				            {1, "Chicago", "IL", 1, 41.8781, -87.6298},
+				            {2, "Kansas City", "MO", 1, 39.0997, -94.5786},
+				            {3, "Minneapolis", "MN", 1, 44.9778, -93.265},
+				            {4, "Atlanta", "GA", 2, 33.749, -84.388},
+				            {5, "Miami", "FL", 2, 25.7617, -80.1918},
+				            {6, "Charlotte", "NC", 2, 35.2271, -80.8431},
+				            {7, "Seattle", "WA", 3, 47.6062, -122.3321},
+				            {8, "Portland", "OR", 3, 45.5152, -122.6784},
+				            {9, "San Francisco", "CA", 3, 37.7749, -122.4194},
+				            {10, "Boston", "MA", 4, 42.3601, -71.0589},
+				            {11, "New York", "NY", 4, 40.7128, -74.006},
+				            {12, "Philadelphia", "PA", 4, 39.9526, -75.1652},
+				            {13, "Phoenix", "AZ", 5, 33.4484, -112.074},
+				            {14, "Dallas", "TX", 5, 32.7767, -96.797},
+				            {15, "Denver", "CO", 5, 39.7392, -104.9903}
+				        }
+				    ),
+				    Tipos = Table.TransformColumnTypes(Source, {{"location_sk", Int64.Type}, {"city", type text}, {"state", type text}, {"region_sk", Int64.Type}, {"latitude", type number}, {"longitude", type number}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "_comment": "Exemplo para ~/.claude/settings.json. Mescle com o que você já tem; as chaves que começam com _ são só comentário e podem ser apagadas.",
+  "extraKnownMarketplaces": {
+    "fabric-collection": {
+      "source": { "source": "github", "repo": "microsoft/skills-for-fabric" }
+    }
+  },
+  "enabledPlugins": {
+    "powerbi-authoring@fabric-collection": true,
+    "superpowers@claude-plugins-official": true,
+    "claude-md-management@claude-plugins-official": true,
+    "claude-code-setup@claude-plugins-official": true,
+    "skill-creator@claude-plugins-official": true
+  },
+  "_enabledPlugins_opcionais": "github@claude-plugins-official: útil para PRs e issues; exige autenticação do GitHub. O pbi-forge entra por 'claude plugin install pbi-forge@ai-analyst --scope user' (SETUP.md).",
+  "_preferencias": "Ajuste ao seu gosto; nada disso é exigido pelo repositório.",
+  "model": "opus",
+  "effortLevel": "high",
+  "autoUpdatesChannel": "latest"
+}

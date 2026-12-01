@@ -1,0 +1,19 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1400" height="900" fill="#EBEBEB"/>
+<rect x="16" y="32" width="1368" height="52" rx="8" fill="white"/>
+<text x="32" y="65" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#242424">Cartões</text>
+<rect x="16" y="92" width="1368" height="74" rx="8" fill="white"/>
+<rect x="16" y="174" width="267.2" height="98" rx="8" fill="white"/>
+<rect x="291.2" y="174" width="267.2" height="98" rx="8" fill="white"/>
+<rect x="566.4" y="174" width="267.2" height="98" rx="8" fill="white"/>
+<rect x="841.6" y="174" width="267.2" height="98" rx="8" fill="white"/>
+<rect x="1116.8" y="174" width="267.2" height="98" rx="8" fill="white"/>
+<rect x="16" y="280" width="267.2" height="98" rx="8" fill="white"/>
+<rect x="291.2" y="280" width="267.2" height="98" rx="8" fill="white"/>
+<rect x="566.4" y="280" width="267.2" height="98" rx="8" fill="white"/>
+<rect x="841.6" y="280" width="267.2" height="98" rx="8" fill="white"/>
+<rect x="1116.8" y="280" width="267.2" height="98" rx="8" fill="white"/>
+<rect x="16" y="386" width="680.0" height="300" rx="8" fill="white"/>
+<rect x="704.0" y="386" width="680.0" height="300" rx="8" fill="white"/>
+<rect x="16" y="694" width="1368.0" height="174" rx="8" fill="white"/>
+</svg>

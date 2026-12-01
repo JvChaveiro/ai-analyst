@@ -1,0 +1,157 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "d89ae5f125fcb326ad9c",
+  "displayName": "Alternância de visões",
+  "displayOption": "FitToWidth",
+  "height": 1210,
+  "width": 1400,
+  "objects": {
+    "displayArea": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "ThemeDataColor": {
+                    "ColorId": 0,
+                    "Percent": -0.1
+                  }
+                }
+              }
+            }
+          },
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'gallery_alternancia.svg'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "gallery_alternancia.svg"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "c653ea7112ff3f69467e",
+      "target": "ca192d250bee296bc67d",
+      "type": "NoFilter"
+    },
+    {
+      "source": "c653ea7112ff3f69467e",
+      "target": "b57d120eb0a65d9576e1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "c653ea7112ff3f69467e",
+      "target": "517e1ef4fa13faa9ce22",
+      "type": "NoFilter"
+    },
+    {
+      "source": "c653ea7112ff3f69467e",
+      "target": "24d269cf0a1228941a8f",
+      "type": "NoFilter"
+    },
+    {
+      "source": "c653ea7112ff3f69467e",
+      "target": "a9febd91fcd072d1b738",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca192d250bee296bc67d",
+      "target": "c653ea7112ff3f69467e",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca192d250bee296bc67d",
+      "target": "63f74c49ac797724cb6a",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca192d250bee296bc67d",
+      "target": "517e1ef4fa13faa9ce22",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca192d250bee296bc67d",
+      "target": "24d269cf0a1228941a8f",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca192d250bee296bc67d",
+      "target": "a9febd91fcd072d1b738",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a9febd91fcd072d1b738",
+      "target": "c653ea7112ff3f69467e",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a9febd91fcd072d1b738",
+      "target": "63f74c49ac797724cb6a",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a9febd91fcd072d1b738",
+      "target": "ca192d250bee296bc67d",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a9febd91fcd072d1b738",
+      "target": "b57d120eb0a65d9576e1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a9febd91fcd072d1b738",
+      "target": "517e1ef4fa13faa9ce22",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a9febd91fcd072d1b738",
+      "target": "24d269cf0a1228941a8f",
+      "type": "NoFilter"
+    }
+  ]
+}

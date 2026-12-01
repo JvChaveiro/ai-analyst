@@ -1,0 +1,15 @@
+{
+  "visualHeaderTooltip": [
+    {
+      "properties": {
+        "text": {
+          "expr": {
+            "Literal": {
+              "Value": "'<TEXTO_DO_TOOLTIP>'"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

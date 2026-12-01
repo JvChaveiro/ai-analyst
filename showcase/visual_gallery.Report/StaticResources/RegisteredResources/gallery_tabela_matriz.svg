@@ -1,0 +1,11 @@
+<svg width="1400" height="1210" viewBox="0 0 1400 1210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1400" height="1210" fill="#EBEBEB"/>
+<rect x="16" y="32" width="1368" height="52" rx="8" fill="white"/>
+<text x="32" y="65" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#242424">Tabela &amp; Matriz</text>
+<rect x="16" y="92" width="1368" height="74" rx="8" fill="white"/>
+<rect x="16" y="174" width="680.0" height="300" rx="8" fill="white"/>
+<rect x="704.0" y="174" width="680.0" height="300" rx="8" fill="white"/>
+<rect x="16" y="482" width="680.0" height="300" rx="8" fill="white"/>
+<rect x="704.0" y="482" width="680.0" height="300" rx="8" fill="white"/>
+<rect x="16" y="790" width="1368.0" height="380" rx="8" fill="white"/>
+</svg>

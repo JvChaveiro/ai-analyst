@@ -1,0 +1,41 @@
+table dim_region
+	lineageTag: dd52128b-a1e7-5125-9931-a8c7062943db
+
+	column region_sk
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		isHidden
+		lineageTag: 9c3d9b8e-4d03-5110-a565-f1ca7df426ba
+		sourceColumn: region_sk
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		summarizeBy: none
+		lineageTag: bbffce7d-fe6e-581a-9886-8b4be2b38e53
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_region = m
+		mode: import
+		queryGroup: Dimension
+		source =
+				let
+				    Source = #table(
+				        {"region_sk", "region"},
+				        {
+				            {1, "Centro-Oeste"},
+				            {2, "Sudeste"},
+				            {3, "Oeste"},
+				            {4, "Nordeste"},
+				            {5, "Sudoeste"}
+				        }
+				    ),
+				    Tipos = Table.TransformColumnTypes(Source, {{"region_sk", Int64.Type}, {"region", type text}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

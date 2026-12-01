@@ -1,0 +1,67 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "<VISUAL_ID>",
+  "position": {
+    "x": <X>,
+    "y": <Y>,
+    "z": <Z>,
+    "height": 28,
+    "width": 99,
+    "tabOrder": <TAB_ORDER>
+  },
+  "visual": {
+    "visualType": "actionButton",
+    "objects": {
+      "icon": [
+        {
+          "properties": {
+            "shapeType": {"expr": {"Literal": {"Value": "'custom'"}}},
+            "image": {
+              "image": {
+                "name": {"expr": {"Literal": {"Value": "'<ICON_FILE_NAME>'"}}},
+                "url": {
+                  "expr": {
+                    "ResourcePackageItem": {
+                      "PackageName": "RegisteredResources",
+                      "PackageType": 1,
+                      "ItemName": "<ICON_REGISTERED_ITEM_NAME>"
+                    }
+                  }
+                },
+                "scaling": {"expr": {"Literal": {"Value": "'Normal'"}}}
+              }
+            }
+          },
+          "selector": {"id": "default"}
+        },
+        {"properties": {"show": {"expr": {"Literal": {"Value": "true"}}}}}
+      ],
+      "text": [
+        {"properties": {"show": {"expr": {"Literal": {"Value": "true"}}}}},
+        {
+          "properties": {
+            "text": {"expr": {"Literal": {"Value": "'<BUTTON_TEXT>'"}}},
+            "fontColor": {"solid": {"color": {"expr": {"Literal": {"Value": "'<BUTTON_TEXT_COLOR>'"}}}}}
+          },
+          "selector": {"id": "default"}
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "visualLink": [
+        {
+          "properties": {
+            "show": {"expr": {"Literal": {"Value": "true"}}},
+            "type": {"expr": {"Literal": {"Value": "'Bookmark'"}}},
+            "bookmark": {"expr": {"Literal": {"Value": "'<TARGET_BOOKMARK_NAME>'"}}},
+            "showDefaultTooltip": {"expr": {"Literal": {"Value": "true"}}},
+            "tooltip": {"expr": {"Literal": {"Value": "'<TOOLTIP_TEXT>'"}}}
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "<PARENT_GROUP_NAME>",
+  "howCreated": "InsertVisualButton"
+}

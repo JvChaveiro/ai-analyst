@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "<VISUAL_NAME>",
+  "position": {
+    "x": <POSITION_X>,
+    "y": <POSITION_Y>,
+    "z": <POSITION_Z>,
+    "height": <POSITION_HEIGHT>,
+    "width": <POSITION_WIDTH>,
+    "tabOrder": <TAB_ORDER>
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<COL1_ENTITY>" }
+                  },
+                  "Property": "<COL1_PROPERTY>"
+                }
+              },
+              "queryRef": "<COL1_QUERY_REF>",
+              "nativeQueryRef": "<COL1_NATIVE_REF>"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<COL2_ENTITY>" }
+                  },
+                  "Property": "<COL2_PROPERTY>"
+                }
+              },
+              "queryRef": "<COL2_QUERY_REF>",
+              "nativeQueryRef": "<COL2_NATIVE_REF>"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<COL3_ENTITY>" }
+                  },
+                  "Property": "<COL3_PROPERTY>"
+                }
+              },
+              "queryRef": "<COL3_QUERY_REF>",
+              "nativeQueryRef": "<COL3_NATIVE_REF>"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": { "expr": { "Literal": { "Value": "<TITLE_TEXT>" } } }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

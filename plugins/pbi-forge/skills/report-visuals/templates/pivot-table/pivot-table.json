@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "<VISUAL_ID>",
+  "position": {
+    "x": <X>,
+    "y": <Y>,
+    "z": <Z>,
+    "height": <HEIGHT>,
+    "width": <WIDTH>,
+    "tabOrder": <TAB_ORDER>
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {"SourceRef": {"Entity": "<ROW_1_TABLE>"}},
+                  "Property": "<ROW_1_COLUMN>"
+                }
+              },
+              "queryRef": "<ROW_1_TABLE>.<ROW_1_COLUMN>",
+              "nativeQueryRef": "<ROW_1_DISPLAY_NAME>",
+              "displayName": "<ROW_1_DISPLAY_NAME>"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {"SourceRef": {"Entity": "<VALUE_1_TABLE>"}},
+                  "Property": "<VALUE_1_COLUMN_OR_MEASURE>"
+                }
+              },
+              "queryRef": "<VALUE_1_TABLE>.<VALUE_1_COLUMN_OR_MEASURE>",
+              "nativeQueryRef": "<VALUE_1_DISPLAY_NAME>",
+              "displayName": "<VALUE_1_DISPLAY_NAME>"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "<PARENT_GROUP_NAME>"
+}

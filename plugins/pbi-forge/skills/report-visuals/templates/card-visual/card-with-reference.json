@@ -1,0 +1,121 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "<VISUAL_NAME>",
+  "position": {
+    "x": <POSITION_X>,
+    "y": <POSITION_Y>,
+    "z": <POSITION_Z>,
+    "height": <POSITION_HEIGHT>,
+    "width": <POSITION_WIDTH>,
+    "tabOrder": <TAB_ORDER>
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<MEASURE_ENTITY>" }
+                  },
+                  "Property": "<MEASURE_PROPERTY>"
+                }
+              },
+              "queryRef": "<MEASURE_QUERY_REF>",
+              "nativeQueryRef": "<MEASURE_PROPERTY>"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": { "Entity": "<MEASURE_ENTITY>" }
+                },
+                "Property": "<MEASURE_PROPERTY>"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "referenceLabel": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<REF_ENTITY>" }
+                  },
+                  "Property": "<REF_PROPERTY>"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              { "dataViewWildcard": { "matchingOption": 0 } }
+            ],
+            "metadata": "<MEASURE_QUERY_REF>",
+            "id": "<REF_FIELD_ID>",
+            "order": 0
+          }
+        }
+      ],
+      "referenceLabelDetail": [
+        {
+          "properties": {
+            "showBlankAs": { "expr": { "Literal": { "Value": "<BLANK_AS_TEXT>" } } }
+          },
+          "selector": {
+            "metadata": "<MEASURE_QUERY_REF>",
+            "id": "<REF_FIELD_ID>"
+          }
+        }
+      ],
+      "image": [
+        {
+          "properties": {
+            "image": {
+              "image": {
+                "name": { "expr": { "Literal": { "Value": "<ICON_DISPLAY_NAME>" } } },
+                "url": {
+                  "expr": {
+                    "ResourcePackageItem": {
+                      "PackageName": "RegisteredResources",
+                      "PackageType": 1,
+                      "ItemName": "<ICON_ITEM_NAME>"
+                    }
+                  }
+                },
+                "scaling": { "expr": { "Literal": { "Value": "'Normal'" } } }
+              }
+            }
+          },
+          "selector": { "id": "default" }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": { "expr": { "Literal": { "Value": "<TITLE_TEXT>" } } }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "<PARENT_GROUP_NAME>"
+}

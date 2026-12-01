@@ -1,0 +1,87 @@
+table dim_date
+	lineageTag: b3d3eb31-6102-5dad-b910-b7314dab186e
+
+	column date
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		summarizeBy: none
+		lineageTag: 00fb402a-bc2b-51de-9d6b-f010f29c252d
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+	column year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		lineageTag: ef5e8ead-bf3a-58f5-af20-e7b372709cf3
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_num
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		isHidden
+		lineageTag: 22d331a1-7bfe-5136-a696-f6d13fd8d327
+		sourceColumn: month_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_name
+		dataType: string
+		summarizeBy: none
+		sortByColumn: month_num
+		lineageTag: 4543cd60-0559-57c1-a5b1-1f525b551abd
+		sourceColumn: month_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column quarter
+		dataType: string
+		summarizeBy: none
+		lineageTag: 70a2ba02-bea1-5a0b-9165-a9fa522c24c1
+		sourceColumn: quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_date = m
+		mode: import
+		queryGroup: Dimension
+		source =
+				let
+				    Source = #table(
+				        {"date", "year", "month_num", "month_name", "quarter"},
+				        {
+				            {#date(2025,1,1), 2025, 1, "Jan", "T1"},
+				            {#date(2025,2,1), 2025, 2, "Fev", "T1"},
+				            {#date(2025,3,1), 2025, 3, "Mar", "T1"},
+				            {#date(2025,4,1), 2025, 4, "Abr", "T2"},
+				            {#date(2025,5,1), 2025, 5, "Mai", "T2"},
+				            {#date(2025,6,1), 2025, 6, "Jun", "T2"},
+				            {#date(2025,7,1), 2025, 7, "Jul", "T3"},
+				            {#date(2025,8,1), 2025, 8, "Ago", "T3"},
+				            {#date(2025,9,1), 2025, 9, "Set", "T3"},
+				            {#date(2025,10,1), 2025, 10, "Out", "T4"},
+				            {#date(2025,11,1), 2025, 11, "Nov", "T4"},
+				            {#date(2025,12,1), 2025, 12, "Dez", "T4"},
+				            {#date(2026,1,1), 2026, 1, "Jan", "T1"},
+				            {#date(2026,2,1), 2026, 2, "Fev", "T1"},
+				            {#date(2026,3,1), 2026, 3, "Mar", "T1"},
+				            {#date(2026,4,1), 2026, 4, "Abr", "T2"},
+				            {#date(2026,5,1), 2026, 5, "Mai", "T2"},
+				            {#date(2026,6,1), 2026, 6, "Jun", "T2"},
+				            {#date(2026,7,1), 2026, 7, "Jul", "T3"},
+				            {#date(2026,8,1), 2026, 8, "Ago", "T3"},
+				            {#date(2026,9,1), 2026, 9, "Set", "T3"},
+				            {#date(2026,10,1), 2026, 10, "Out", "T4"},
+				            {#date(2026,11,1), 2026, 11, "Nov", "T4"},
+				            {#date(2026,12,1), 2026, 12, "Dez", "T4"}
+				        }
+				    ),
+				    Tipos = Table.TransformColumnTypes(Source, {{"date", type date}, {"year", Int64.Type}, {"month_num", Int64.Type}, {"month_name", type text}, {"quarter", type text}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

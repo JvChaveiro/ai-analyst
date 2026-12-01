@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Por Categoria",
+  "name": "bf7de2ddd99553ec9031",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "2b6b8e086d377824245d",
+      "c2ca3ba1ed4e32c62851"
+    ],
+    "suppressActiveSection": true,
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.11",
+    "activeSection": "d89ae5f125fcb326ad9c",
+    "sections": {
+      "d89ae5f125fcb326ad9c": {
+        "visualContainers": {},
+        "visualContainerGroups": {
+          "2b6b8e086d377824245d": {
+            "isHidden": true
+          },
+          "c2ca3ba1ed4e32c62851": {
+            "isHidden": false
+          }
+        }
+      }
+    }
+  }
+}

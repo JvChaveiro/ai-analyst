@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "<VISUAL_ID>",
+  "position": {
+    "x": <X>,
+    "y": <Y>,
+    "z": <Z>,
+    "height": <HEIGHT>,
+    "width": <WIDTH>,
+    "tabOrder": <TAB_ORDER>
+  },
+  "visual": {
+    "visualType": "funnel",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {"SourceRef": {"Entity": "<CATEGORY_TABLE>"}},
+                  "Property": "<CATEGORY_COLUMN>"
+                }
+              },
+              "queryRef": "<CATEGORY_TABLE>.<CATEGORY_COLUMN>",
+              "nativeQueryRef": "<CATEGORY_DISPLAY_NAME>",
+              "displayName": "<CATEGORY_DISPLAY_NAME>"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {"SourceRef": {"Entity": "<VALUE_TABLE>"}},
+                  "Property": "<VALUE_MEASURE>"
+                }
+              },
+              "queryRef": "<VALUE_TABLE>.<VALUE_MEASURE>",
+              "nativeQueryRef": "<VALUE_DISPLAY_NAME>",
+              "displayName": "<VALUE_DISPLAY_NAME>"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "<PARENT_GROUP_NAME>"
+}

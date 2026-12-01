@@ -1,0 +1,14 @@
+{
+  "name": "grp_inner",
+  "position": {
+    "x": 20,
+    "y": 30,
+    "width": 400,
+    "height": 300
+  },
+  "visualGroup": {
+    "displayName": "Totais",
+    "groupMode": "ScaleMode"
+  },
+  "parentGroupName": "grp_outer"
+}

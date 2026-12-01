@@ -1,0 +1,9 @@
+{
+  "$schema": "x",
+  "pageOrder": [
+    "overview",
+    "detail",
+    "tip"
+  ],
+  "activePageName": "detail"
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "x",
+  "name": "v_card",
+  "position": {
+    "x": 50,
+    "y": 40,
+    "width": 200,
+    "height": 100,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_sales"
+                    }
+                  },
+                  "Property": "sales__sum"
+                }
+              },
+              "queryRef": "x.y"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Total de vendas'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

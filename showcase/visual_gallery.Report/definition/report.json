@@ -1,0 +1,180 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY26SU05",
+      "reportVersionAtImport": {
+        "visual": "2.9.0",
+        "report": "3.3.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "default_theme.json",
+      "reportVersionAtImport": {
+        "visual": "2.9.0",
+        "report": "3.3.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY26SU05",
+          "path": "BaseThemes/CY26SU05.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "default_theme.json",
+          "path": "default_theme.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "gallery_barras.svg",
+          "path": "gallery_barras.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_colunas.svg",
+          "path": "gallery_colunas.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_linhas.svg",
+          "path": "gallery_linhas.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_area.svg",
+          "path": "gallery_area.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_combinado.svg",
+          "path": "gallery_combinado.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_parte_do_todo.svg",
+          "path": "gallery_parte_do_todo.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_dispersao.svg",
+          "path": "gallery_dispersao.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_tabela_matriz.svg",
+          "path": "gallery_tabela_matriz.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_mapas.svg",
+          "path": "gallery_mapas.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_cartoes.svg",
+          "path": "gallery_cartoes.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_filtros.svg",
+          "path": "gallery_filtros.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_botoes.svg",
+          "path": "gallery_botoes.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_form_condicional.svg",
+          "path": "gallery_form_condicional.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_tooltips.svg",
+          "path": "gallery_tooltips.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_analise.svg",
+          "path": "gallery_analise.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_alternancia.svg",
+          "path": "gallery_alternancia.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon_list.svg",
+          "path": "icon_list.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon_arrow.svg",
+          "path": "icon_arrow.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon_clock.svg",
+          "path": "icon_clock.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon_check.svg",
+          "path": "icon_check.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon_x.svg",
+          "path": "icon_x.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gallery_placeholder_image.svg",
+          "path": "gallery_placeholder_image.svg",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

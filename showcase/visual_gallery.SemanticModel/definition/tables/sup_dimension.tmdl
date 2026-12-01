@@ -1,0 +1,48 @@
+table sup_dimension
+	lineageTag: b2f3a4c5-d6e7-4fca-9bdc-4d5e6f7a8b9c
+
+	column parameter
+		lineageTag: c3a4b5d6-e7f8-4adb-acee-5e6f7a8b9c0d
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: parameterOrder
+
+		relatedColumnDetails
+			groupByColumn: parameterFields
+
+		annotation SummarizationSetBy = Automatic
+
+	column parameterFields
+		isHidden
+		lineageTag: d4b5c6e7-f8a9-4bec-bdff-6f7a8b9c0d1e
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: parameterOrder
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column parameterOrder
+		isHidden
+		formatString: 0
+		lineageTag: e5c6d7f8-a9b0-4cfd-8e0a-7a8b9c0d1e2f
+		summarizeBy: none
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = User
+
+	partition sup_dimension = calculated
+		mode: import
+		source =
+				
+				{
+				    ("Categoria", NAMEOF('dim_product'[category]),    0),
+				    ("Região",  NAMEOF('dim_region'[region]),         1),
+				    ("Mês",     NAMEOF('dim_date'[month_name]), 2)
+				}
+

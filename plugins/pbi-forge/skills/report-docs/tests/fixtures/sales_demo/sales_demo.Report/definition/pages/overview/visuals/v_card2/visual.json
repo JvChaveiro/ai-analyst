@@ -1,0 +1,50 @@
+{
+  "$schema": "x",
+  "name": "v_card2",
+  "position": {
+    "x": 400,
+    "y": 45,
+    "width": 200,
+    "height": 100,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_sales"
+                    }
+                  },
+                  "Property": "orders__count"
+                }
+              },
+              "queryRef": "x.y"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pedidos'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

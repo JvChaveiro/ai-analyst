@@ -1,0 +1,44 @@
+{
+  "_comment": "Blocos para adicionar small multiples a um visual cartesiano existente. NÃO é um visual completo — copie cada bloco para o lugar indicado no visual.json alvo.",
+
+  "queryState.SmallMultiples": {
+    "projections": [
+      {
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": { "Entity": "<ENTITY_NAME>" }
+            },
+            "Property": "<SMALL_MULTIPLES_PROPERTY>"
+          }
+        },
+        "queryRef": "<ENTITY_NAME>.<SMALL_MULTIPLES_PROPERTY>",
+        "nativeQueryRef": "<SMALL_MULTIPLES_PROPERTY>"
+      }
+    ]
+  },
+
+  "objects.smallMultiplesLayout": [
+    {
+      "properties": {
+        "rowCount": { "expr": { "Literal": { "Value": "<ROW_COUNT>L" } } },
+        "columnCount": { "expr": { "Literal": { "Value": "<COLUMN_COUNT>L" } } },
+        "gridLineType": { "expr": { "Literal": { "Value": "'inner'" } } },
+        "gridLineColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#EBEBEB'" } } } } },
+        "backgroundTransparency": { "expr": { "Literal": { "Value": "0D" } } }
+      }
+    }
+  ],
+
+  "objects.subheader": [
+    {
+      "properties": {
+        "fontSize": { "expr": { "Literal": { "Value": "10D" } } },
+        "fontColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#707070'" } } } } },
+        "bold": { "expr": { "Literal": { "Value": "true" } } },
+        "position": { "expr": { "Literal": { "Value": "'Top'" } } },
+        "alignment": { "expr": { "Literal": { "Value": "'Center'" } } }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ai-analyst",
+  "owner": {
+    "name": "ai-analyst"
+  },
+  "plugins": [
+    {
+      "name": "pbi-forge",
+      "source": "./plugins/pbi-forge",
+      "description": "Power BI (PBIP/PBIR/TMDL) com Claude Code: Power Query, modelo, DAX, relatório, visuais, tema, documentação e ciclo de vida de projeto."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "_comment": "Blocos de linhas de análise para visuais cartesianos existentes. NÃO é um visual completo — copie o bloco desejado para dentro de visual.objects do visual.json alvo. Cada linha dinâmica leva um selector com id hex próprio.",
+
+  "objects.trend": [
+    {
+      "properties": {
+        "show": { "expr": { "Literal": { "Value": "true" } } },
+        "lineColor": { "solid": { "color": { "expr": { "ThemeDataColor": { "ColorId": 4, "Percent": 0 } } } } },
+        "transparency": { "expr": { "Literal": { "Value": "0D" } } },
+        "style": { "expr": { "Literal": { "Value": "'dashed'" } } },
+        "combineSeries": { "expr": { "Literal": { "Value": "true" } } }
+      }
+    }
+  ],
+
+  "objects.averageLine": [
+    {
+      "properties": {
+        "show": { "expr": { "Literal": { "Value": "true" } } },
+        "displayName": { "expr": { "Literal": { "Value": "'Média'" } } },
+        "lineColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#707070'" } } } } },
+        "transparency": { "expr": { "Literal": { "Value": "0D" } } },
+        "style": { "expr": { "Literal": { "Value": "'dotted'" } } },
+        "position": { "expr": { "Literal": { "Value": "'back'" } } },
+        "dataLabelShow": { "expr": { "Literal": { "Value": "false" } } }
+      },
+      "selector": { "id": "<LINE_ID>" }
+    }
+  ],
+
+  "objects.minLine": [
+    {
+      "properties": {
+        "show": { "expr": { "Literal": { "Value": "true" } } },
+        "displayName": { "expr": { "Literal": { "Value": "'Mínimo'" } } },
+        "lineColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#BDBDBD'" } } } } },
+        "transparency": { "expr": { "Literal": { "Value": "0D" } } },
+        "style": { "expr": { "Literal": { "Value": "'dotted'" } } },
+        "position": { "expr": { "Literal": { "Value": "'back'" } } },
+        "dataLabelShow": { "expr": { "Literal": { "Value": "false" } } }
+      },
+      "selector": { "id": "<LINE_ID>" }
+    }
+  ],
+
+  "objects.maxLine": [
+    {
+      "properties": {
+        "show": { "expr": { "Literal": { "Value": "true" } } },
+        "displayName": { "expr": { "Literal": { "Value": "'Máximo'" } } },
+        "lineColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#BDBDBD'" } } } } },
+        "transparency": { "expr": { "Literal": { "Value": "0D" } } },
+        "style": { "expr": { "Literal": { "Value": "'dotted'" } } },
+        "position": { "expr": { "Literal": { "Value": "'back'" } } },
+        "dataLabelShow": { "expr": { "Literal": { "Value": "false" } } }
+      },
+      "selector": { "id": "<LINE_ID>" }
+    }
+  ],
+
+  "objects.medianLine": [
+    {
+      "properties": {
+        "show": { "expr": { "Literal": { "Value": "true" } } },
+        "displayName": { "expr": { "Literal": { "Value": "'Mediana'" } } },
+        "lineColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#707070'" } } } } },
+        "transparency": { "expr": { "Literal": { "Value": "0D" } } },
+        "style": { "expr": { "Literal": { "Value": "'dashed'" } } },
+        "position": { "expr": { "Literal": { "Value": "'back'" } } },
+        "dataLabelShow": { "expr": { "Literal": { "Value": "false" } } }
+      },
+      "selector": { "id": "<LINE_ID>" }
+    }
+  ],
+
+  "objects.y1AxisReferenceLine": [
+    {
+      "properties": {
+        "show": { "expr": { "Literal": { "Value": "true" } } },
+        "displayName": { "expr": { "Literal": { "Value": "'<REFERENCE_NAME>'" } } },
+        "value": { "expr": { "Literal": { "Value": "<REFERENCE_VALUE>D" } } },
+        "lineColor": { "solid": { "color": { "expr": { "ThemeDataColor": { "ColorId": 5, "Percent": 0 } } } } },
+        "transparency": { "expr": { "Literal": { "Value": "0D" } } },
+        "style": { "expr": { "Literal": { "Value": "'dashed'" } } },
+        "position": { "expr": { "Literal": { "Value": "'front'" } } },
+        "dataLabelShow": { "expr": { "Literal": { "Value": "true" } } },
+        "dataLabelColor": { "solid": { "color": { "expr": { "ThemeDataColor": { "ColorId": 5, "Percent": 0 } } } } },
+        "dataLabelText": { "expr": { "Literal": { "Value": "'NameAndValue'" } } },
+        "dataLabelHorizontalPosition": { "expr": { "Literal": { "Value": "'left'" } } },
+        "dataLabelVerticalPosition": { "expr": { "Literal": { "Value": "'above'" } } }
+      },
+      "selector": { "id": "<LINE_ID>" }
+    }
+  ],
+
+  "objects.forecast": [
+    {
+      "properties": {
+        "show": { "expr": { "Literal": { "Value": "true" } } },
+        "displayName": { "expr": { "Literal": { "Value": "'Previsão'" } } },
+        "lineColor": { "solid": { "color": { "expr": { "ThemeDataColor": { "ColorId": 3, "Percent": 0 } } } } },
+        "transparency": { "expr": { "Literal": { "Value": "0D" } } },
+        "style": { "expr": { "Literal": { "Value": "'dashed'" } } },
+        "forecastLength": { "expr": { "Literal": { "Value": "6L" } } },
+        "confidenceLevel": { "expr": { "Literal": { "Value": "0.95D" } } },
+        "ignoreLast": { "expr": { "Literal": { "Value": "0L" } } }
+      },
+      "selector": { "id": "<LINE_ID>" }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+/// Tabela de armazenamento de medidas
+table measure
+	lineageTag: 8f4c2d1a-9b3e-4a7d-b6c5-2e1f0a9d8c7b
+
+	measure Quantidade = SUM( fact_sales[quantity] )
+		formatString: #,0
+		lineageTag: c1a2b3d4-e5f6-4a1b-8c2d-3e4f5a6b7c8d
+
+	measure Receita = SUM( fact_sales[revenue] )
+		formatString: \$ #,0
+		lineageTag: d2b3c4e5-f6a7-4b2c-9d3e-4f5a6b7c8d9e
+
+	measure Custo = SUM( fact_sales[cost] )
+		formatString: \$ #,0
+		lineageTag: e3c4d5f6-a7b8-4c3d-ae4f-5a6b7c8d9e0f
+
+	measure Lucro = [Receita] - [Custo]
+		formatString: \$ #,0
+		lineageTag: f4d5e6a7-b8c9-4d4e-bf5a-6b7c8d9e0f1a
+
+	measure Meta = SUM( fact_sales[target] )
+		formatString: \$ #,0
+		lineageTag: a5e6f7b8-c9d0-4e5f-8a6b-7c8d9e0f1a2b
+
+	measure '% Atingimento' =
+			
+			DIVIDE(
+			    [Receita],
+			    [Meta]
+			)
+		formatString: 0.0%
+		lineageTag: b6f7a8c9-d0e1-4f6a-9b7c-8d9e0f1a2b3c
+
+	measure 'Quantidade LY' =
+			
+			CALCULATE(
+			    [Quantidade],
+			    REMOVEFILTERS( dim_date[year], dim_date[date] ),
+			    dim_date[year] = SELECTEDVALUE( dim_date[year] ) - 1
+			)
+		formatString: #,0
+		lineageTag: c7a8b9d0-e1f2-4a7b-8c8d-9e0f1a2b3c4d
+
+	measure 'Quantidade YoY %' =
+			
+			DIVIDE(
+			    [Quantidade] - [Quantidade LY],
+			    [Quantidade LY]
+			)
+		formatString: 0.0%
+		lineageTag: d8b9c0e1-f2a3-4b8c-9d9e-0f1a2b3c4d5e
+
+	measure 'Receita MoM %' =
+			
+			VAR _atual = MAX( dim_date[date] )
+			VAR _anterior = EDATE( _atual, -1 )
+			VAR _fat_anterior =
+			    CALCULATE(
+			        [Receita],
+			        REMOVEFILTERS( dim_date ),
+			        dim_date[date] = _anterior
+			    )
+			RETURN
+			    DIVIDE( [Receita] - _fat_anterior, _fat_anterior )
+		formatString: 0.0%
+		lineageTag: e9c0d1f2-a3b4-4c9d-aeaf-1a2b3c4d5e6f
+
+	measure 'Status Meta' =
+			
+			SWITCH(
+			    TRUE(),
+			    [% Atingimento] >= 1,    "Acima da meta",
+			    [% Atingimento] >= 0.95, "Na meta",
+			    "Abaixo da meta"
+			)
+		lineageTag: f0d1e2a3-b4c5-4dae-bfba-2b3c4d5e6f7a
+
+	measure 'Status Meta Cor' =
+			
+			SWITCH(
+			    [Status Meta],
+			    "Acima da meta",  "#039855",
+			    "Na meta",        "#F79009",
+			    "Abaixo da meta", "#F04438"
+			)
+		lineageTag: a1e2f3b4-c5d6-4ebf-8acb-3c4d5e6f7a8b
+
+	measure 'Título Dinâmico' =
+			
+			"Receita total: " & FORMAT( [Receita], "$ #,0" )
+		lineageTag: b2f3a4c5-d6e7-4fcb-9bdc-4d5e6f7a8b9d
+
+	partition measure = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows({}, {"Column1"}),
+				    #"Removed Columns" = Table.RemoveColumns(Source,{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

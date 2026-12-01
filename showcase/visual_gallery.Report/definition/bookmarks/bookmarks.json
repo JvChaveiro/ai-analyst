@@ -1,0 +1,13 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmarksMetadata/1.0.0/schema.json",
+  "items": [
+    {
+      "name": "d7e9767005f949a11103",
+      "displayName": "visões",
+      "children": [
+        "f1e9e334d2c40e073319",
+        "bf7de2ddd99553ec9031"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "<VISUAL_ID>",
+  "position": {
+    "x": <X>,
+    "y": <Y>,
+    "z": <Z>,
+    "height": <HEIGHT>,
+    "width": <WIDTH>,
+    "tabOrder": <TAB_ORDER>
+  },
+  "visual": {
+    "visualType": "advancedSlicerVisual",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {"SourceRef": {"Entity": "<PARAMETER_TABLE>"}},
+                  "Property": "<PARAMETER_COLUMN>"
+                }
+              },
+              "queryRef": "<PARAMETER_TABLE>.<PARAMETER_COLUMN>"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "layout": [{
+        "properties": {
+          "rowCount": {"expr": {"Literal": {"Value": "<ROW_COUNT>L"}}},
+          "columnCount": {"expr": {"Literal": {"Value": "<COLUMN_COUNT>L"}}}
+        }
+      }],
+      "selection": [{
+        "properties": {
+          "strictSingleSelect": {"expr": {"Literal": {"Value": "true"}}}
+        }
+      }]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "<PARENT_GROUP_NAME>"
+}

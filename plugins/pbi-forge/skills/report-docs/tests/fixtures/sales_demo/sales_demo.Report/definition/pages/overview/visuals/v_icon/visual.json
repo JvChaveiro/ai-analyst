@@ -1,0 +1,29 @@
+{
+  "$schema": "x",
+  "name": "v_icon",
+  "position": {
+    "x": 60,
+    "y": 70,
+    "width": 20,
+    "height": 20,
+    "tabOrder": 3100
+  },
+  "visual": {
+    "visualType": "image",
+    "visualContainerObjects": {
+      "visualLink": [
+        {
+          "properties": {
+            "tooltip": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Soma das vendas do período'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

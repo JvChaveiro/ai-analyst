@@ -1,0 +1,8 @@
+{
+  "name": "tip",
+  "displayName": "Dica de Vendas",
+  "width": 320,
+  "height": 240,
+  "type": "Tooltip",
+  "visibility": "HiddenInViewMode"
+}

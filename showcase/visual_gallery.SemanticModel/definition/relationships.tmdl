@@ -1,0 +1,16 @@
+relationship 1a2b3c4d-5e6f-4a1b-8c2d-3e4f5a6b7c8d
+	fromColumn: fact_sales.date
+	toColumn: dim_date.date
+
+relationship 2b3c4d5e-6f7a-4b2c-9d3e-4f5a6b7c8d9e
+	fromColumn: fact_sales.product_sk
+	toColumn: dim_product.product_sk
+
+relationship 3c4d5e6f-7a8b-4c3d-ae4f-5a6b7c8d9e0f
+	fromColumn: fact_sales.region_sk
+	toColumn: dim_region.region_sk
+
+relationship 4d5e6f7a-8b9c-4d4e-bf5a-6b7c8d9e0f1a
+	fromColumn: fact_sales.location_sk
+	toColumn: dim_location.location_sk
+

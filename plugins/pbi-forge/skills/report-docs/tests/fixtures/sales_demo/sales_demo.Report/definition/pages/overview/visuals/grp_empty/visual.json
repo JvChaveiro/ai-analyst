@@ -1,0 +1,13 @@
+{
+  "name": "grp_empty",
+  "position": {
+    "x": 5,
+    "y": 5,
+    "width": 10,
+    "height": 10
+  },
+  "visualGroup": {
+    "displayName": "Vazio",
+    "groupMode": "ScaleMode"
+  }
+}

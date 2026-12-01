@@ -1,0 +1,26 @@
+# trabalho de cliente — nunca versionar (só o README)
+clients/*
+!clients/README.md
+# dado e binário de Power BI
+*.pbix
+*.pbit
+*.abf
+*.csv
+*.xlsx
+*.parquet
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+# pessoal
+.env
+CLAUDE.local.md
+.claude/settings.local.json
+.vscode/
+.idea/
+.worktrees/
+.superpowers/
+__pycache__/
+*.pyc
+.pytest_cache/
+Thumbs.db
+desktop.ini
+.DS_Store

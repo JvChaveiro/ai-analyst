@@ -1,0 +1,215 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "<VISUAL_NAME>",
+  "position": {
+    "x": <VISUAL_X>,
+    "y": <VISUAL_Y>,
+    "z": 0,
+    "height": <VISUAL_HEIGHT>,
+    "width": <VISUAL_WIDTH>,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "scatterChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<ENTITY_NAME>" }
+                  },
+                  "Property": "<DETAILS_PROPERTY>"
+                }
+              },
+              "queryRef": "<ENTITY_NAME>.<DETAILS_PROPERTY>",
+              "nativeQueryRef": "<DETAILS_PROPERTY>",
+              "active": true
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<MEASURE_ENTITY>" }
+                  },
+                  "Property": "<X_MEASURE>"
+                }
+              },
+              "queryRef": "<MEASURE_ENTITY>.<X_MEASURE>",
+              "nativeQueryRef": "<X_MEASURE>"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<MEASURE_ENTITY>" }
+                  },
+                  "Property": "<Y_MEASURE>"
+                }
+              },
+              "queryRef": "<MEASURE_ENTITY>.<Y_MEASURE>",
+              "nativeQueryRef": "<Y_MEASURE>"
+            }
+          ]
+        },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": { "Entity": "<MEASURE_ENTITY>" }
+                  },
+                  "Property": "<SIZE_MEASURE>"
+                }
+              },
+              "queryRef": "<MEASURE_ENTITY>.<SIZE_MEASURE>",
+              "nativeQueryRef": "<SIZE_MEASURE>"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": { "expr": { "Literal": { "Value": "true" } } },
+            "titleFontSize": { "expr": { "Literal": { "Value": "11D" } } },
+            "titleColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#707070'" } } } } },
+            "labelColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#707070'" } } } } },
+            "gridlineShow": { "expr": { "Literal": { "Value": "true" } } },
+            "gridlineColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#EBEBEB'" } } } } },
+            "gridlineStyle": { "expr": { "Literal": { "Value": "'solid'" } } }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "showAxisTitle": { "expr": { "Literal": { "Value": "true" } } },
+            "titleFontSize": { "expr": { "Literal": { "Value": "10D" } } },
+            "titleColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#707070'" } } } } },
+            "labelColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#BDBDBD'" } } } } },
+            "gridlineShow": { "expr": { "Literal": { "Value": "true" } } },
+            "gridlineColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#EBEBEB'" } } } } },
+            "gridlineStyle": { "expr": { "Literal": { "Value": "'solid'" } } }
+          }
+        }
+      ],
+      "bubbles": [
+        {
+          "properties": {
+            "bubbleSize": { "expr": { "Literal": { "Value": "10D" } } }
+          }
+        }
+      ],
+      "fillPoint": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "true" } } }
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "position": { "expr": { "Literal": { "Value": "'BottomCenter'" } } },
+            "fontSize": { "expr": { "Literal": { "Value": "10D" } } },
+            "labelColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#707070'" } } } } },
+            "showTitle": { "expr": { "Literal": { "Value": "false" } } }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "padding": [
+        {
+          "properties": {
+            "left": { "expr": { "Literal": { "Value": "16D" } } },
+            "top": { "expr": { "Literal": { "Value": "16D" } } },
+            "bottom": { "expr": { "Literal": { "Value": "16D" } } },
+            "right": { "expr": { "Literal": { "Value": "16D" } } }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "false" } } }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "false" } } }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "false" } } }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "keepLayerOrder": { "expr": { "Literal": { "Value": "true" } } }
+          }
+        }
+      ],
+      "spacing": [
+        {
+          "properties": {
+            "customizeSpacing": { "expr": { "Literal": { "Value": "true" } } },
+            "spaceBelowTitle": { "expr": { "Literal": { "Value": "0D" } } },
+            "spaceBelowSubTitle": { "expr": { "Literal": { "Value": "0D" } } },
+            "spaceBelowTitleArea": { "expr": { "Literal": { "Value": "10D" } } }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "false" } } },
+            "fontColor": {
+              "solid": {
+                "color": { "expr": { "Literal": { "Value": "'#BDBDBD'" } } }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "heading": { "expr": { "Literal": { "Value": "'Heading2'" } } },
+            "fontSize": { "expr": { "Literal": { "Value": "12D" } } },
+            "fontColor": {
+              "solid": {
+                "color": { "expr": { "Literal": { "Value": "'#707070'" } } }
+              }
+            },
+            "bold": { "expr": { "Literal": { "Value": "true" } } },
+            "alignment": { "expr": { "Literal": { "Value": "'left'" } } },
+            "titleWrap": { "expr": { "Literal": { "Value": "false" } } }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

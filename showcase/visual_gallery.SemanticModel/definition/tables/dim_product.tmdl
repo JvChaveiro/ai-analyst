@@ -1,0 +1,42 @@
+table dim_product
+	lineageTag: d5f72700-ac1f-57cc-bec8-e64a15cf93a2
+
+	column product_sk
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		isHidden
+		lineageTag: 8355005f-162d-5e1d-9545-390fd43b37b4
+		sourceColumn: product_sk
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		summarizeBy: none
+		lineageTag: 36cdee0e-9090-5039-bc4c-fe9d15ee3273
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_product = m
+		mode: import
+		queryGroup: Dimension
+		source =
+				let
+				    Source = #table(
+				        {"product_sk", "category"},
+				        {
+				            {1, "Eletrônicos"},
+				            {2, "Alimentos"},
+				            {3, "Vestuário"},
+				            {4, "Casa e Jardim"},
+				            {5, "Esportes"},
+				            {6, "Brinquedos"}
+				        }
+				    ),
+				    Tipos = Table.TransformColumnTypes(Source, {{"product_sk", Int64.Type}, {"category", type text}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,31 @@
+{
+  "$schema": "x",
+  "name": "tb_title",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "width": 300,
+    "height": 30
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Resumo de vendas"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "parentGroupName": "grp_outer"
+}

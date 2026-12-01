@@ -1,0 +1,13 @@
+{
+  "$schema": "x",
+  "name": "v_btn",
+  "position": {
+    "x": 1200,
+    "y": 10,
+    "width": 40,
+    "height": 40
+  },
+  "visual": {
+    "visualType": "actionButton"
+  }
+}

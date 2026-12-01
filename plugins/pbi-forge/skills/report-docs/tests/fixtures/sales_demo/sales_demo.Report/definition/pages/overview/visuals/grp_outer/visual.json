@@ -1,0 +1,13 @@
+{
+  "name": "grp_outer",
+  "position": {
+    "x": 100,
+    "y": 100,
+    "width": 600,
+    "height": 400
+  },
+  "visualGroup": {
+    "displayName": "Resumo",
+    "groupMode": "ScaleMode"
+  }
+}

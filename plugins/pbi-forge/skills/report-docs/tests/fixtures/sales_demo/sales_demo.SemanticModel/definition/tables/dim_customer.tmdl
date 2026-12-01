@@ -1,0 +1,10 @@
+table dim_customer
+	lineageTag: 22222222
+
+	column customer_name
+		dataType: string
+		sourceColumn: customer_name
+
+	column segment
+		dataType: string
+		sourceColumn: segment
