@@ -1,0 +1,23 @@
+{
+  "id": "vendas-01-resumo",
+  "titulo": "Painel de Vendas",
+  "pagina": "Resumo",
+  "paginas": ["Resumo", "Detalhe"],
+  "filtros": {"campos": ["Ano", "Mês", "Região", "Canal"]},
+  "linhas": [
+    {"h": 98, "iguais": 4, "blocos": [
+      {"nome": "receita", "visual": "cardVisual", "titulo": "Receita", "valor": "R$ 4,2 mi", "apoio": "+8,1% no ano"},
+      {"nome": "pedidos", "visual": "cardVisual", "titulo": "Pedidos", "valor": "1.240", "apoio": "+3,0% no ano"},
+      {"nome": "ticket", "visual": "cardVisual", "titulo": "Ticket médio", "valor": "R$ 3.387", "apoio": "+4,9% no ano"},
+      {"nome": "clientes", "visual": "cardVisual", "titulo": "Clientes ativos", "valor": "312", "apoio": "-1,2% no ano"}]},
+    {"h": 300, "cols": [8, 4], "blocos": [
+      {"nome": "receita-por-mes", "visual": "columnChart", "titulo": "Receita por mês e canal",
+       "categorias": ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun"], "series": ["Loja", "Online"],
+       "dados": [[210, 225, 240, 238, 260, 275], [90, 110, 130, 145, 160, 190]]},
+      {"nome": "receita-por-regiao", "visual": "clusteredBarChart", "titulo": "Receita por região",
+       "categorias": ["Sul", "Sudeste", "Norte"], "dados": [92, 78, 41]}]},
+    {"h": 356, "cols": [12], "blocos": [
+      {"nome": "listagem", "visual": "tableEx", "titulo": "Pedidos",
+       "colunas": ["Pedido", "Cliente", "Canal", "Valor", "Situação"]}]}
+  ]
+}

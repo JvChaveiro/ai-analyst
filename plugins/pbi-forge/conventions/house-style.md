@@ -10,7 +10,7 @@ No auditor, a mesma separação: checagem de fato é sempre ligada; checagem de 
 por configuração (`skills/report-inspector/scripts/audit-config.default.json`, sobreposta por
 `--config clients/<nome>/<config>.json`).
 
-O índice lista os **99 selos** do plugin, um por seção ou item (as referências de gráfico que
+O índice lista os **100 selos** do plugin, um por seção ou item (as referências de gráfico que
 repetem a mesma seção entram numa linha só). Ao acrescentar ou retirar um selo, atualize a
 tabela; o procedimento de conferência está em `MAINTENANCE.md` §8.
 
@@ -82,6 +82,7 @@ tabela; o procedimento de conferência está em `MAINTENANCE.md` §8.
 | `skills/report-layout/references/figma-svg-background.md` §9 | Construir em ondas a partir do protótipo |
 | `skills/report-layout/references/figma-svg-background.md` §10 | Ler o protótipo sem inventar requisito |
 | `skills/report-layout/references/svg-icons.md` §7 | Lint antes de um SVG entrar no acervo |
+| `skills/report-mockup/SKILL.md` | Padrão de página do mockup: medidas e cores |
 | `skills/report-inspector/SKILL.md` | Fato × estilo da casa |
 | `skills/report-visuals/references/action-button.md` | Estilo do botão |
 | `skills/report-visuals/references/advanced-slicer.md` | Duas roupagens para o seletor de field parameter |

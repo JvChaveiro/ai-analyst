@@ -1,0 +1,16 @@
+{
+  "id": "avaliacoes",
+  "titulo": "Painel de Auditorias",
+  "pagina": "Auditorias",
+  "paginas": ["Acompanhamento", "Auditorias"],
+  "filtros": {"h": 76, "campos": ["Ano", "Região", "Cidade", "Tipo de loja", "Categoria", "Supervisor", "Auditor", "Marca"]},
+  "linhas": [
+    {"h": 98, "iguais": 4, "blocos": [{"visual": "cardVisual", "titulo": "Total"}, {"visual": "cardVisual", "titulo": "Realizadas"}, {"visual": "cardVisual", "titulo": "Pendentes"}, {"visual": "cardVisual", "titulo": "Lojas"}]},
+    {"h": 276, "w": [400, 960], "blocos": [{"visual": "donutChart", "titulo": "Auditorias realizadas por categoria"}, {"visual": "hundredPercentStackedBarChart", "titulo": "Número de auditorias"}]},
+    {"h": 276, "cols": [6, 6], "blocos": [{"visual": "hundredPercentStackedBarChart", "titulo": "Auditorias por supervisor"}, {"visual": "hundredPercentStackedBarChart", "titulo": "Auditorias por auditor"}]},
+    {"h": 76, "cols": [12], "blocos": [{"visual": "slicer", "nome": "filtros-protocolo", "campos": ["Roteiro", "Item de auditoria", "Turno"]}]},
+    {"h": 329, "cols": [12], "blocos": [{"visual": "composto", "titulo": "Por loja / Por marca", "itens": ["abas (bookmark)", "roscas: Limpeza, Estoque, Atendimento"]}]},
+    {"h": 276, "w": [960, 400], "blocos": [{"visual": "barChart", "titulo": "Quantidade de Itens"}, {"visual": "donutChart", "titulo": "Itens realizados"}]},
+    {"h": 617, "cols": [12], "blocos": [{"visual": "composto", "titulo": "Itens de auditoria", "itens": ["2 x 2: barras, colunas, rosca, colunas"]}]}
+  ]
+}

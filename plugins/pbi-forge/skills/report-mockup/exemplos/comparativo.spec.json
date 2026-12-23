@@ -1,0 +1,15 @@
+{
+  "id": "comparativo",
+  "titulo": "Painel de Visitas",
+  "pagina": "Comparativo",
+  "paginas": ["Acompanhamento", "Comparativo", "Agenda", "Visitas", "Gerencial"],
+  "lateral": {"w": 300, "h": 866, "bloco": {"visual": "slicer", "campos": ["Ano", "Categoria", "Responsável", "Período", {"nome": "Estado", "lista": true, "h": 170}, {"nome": "Município", "lista": true, "h": 190}, {"nome": "Regional", "lista": true, "h": 190}]}},
+  "linhas": [
+    {"h": 298, "cols": [12], "blocos": [{"visual": "composto", "titulo": "Comparativo A x B", "itens": ["seletores dos dois lados", "receita e volume"]}]},
+    {"h": 390, "cols": [12], "blocos": [{"visual": "tableEx", "titulo": "Itens de análise"}]},
+    {"h": 48, "cols": [12], "blocos": [{"visual": "textbox", "titulo": "Desempenho geral"}]},
+    {"h": 300, "cols": [12], "blocos": [{"visual": "clusteredColumnChart", "titulo": "Volume vendido"}]},
+    {"h": 300, "cols": [12], "blocos": [{"visual": "clusteredColumnChart", "titulo": "Diferença de itens"}]},
+    {"h": 600, "cols": [12], "blocos": [{"visual": "azureMap", "titulo": "Localização"}]}
+  ]
+}

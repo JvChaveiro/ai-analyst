@@ -59,7 +59,7 @@ Desktop e comparar com um gabarito.
 | Formato | Estrutura | Exemplos |
 |---|---|---|
 | visual | `SKILL.md` com tabela de roteamento + `references/<visual>.md` + `templates/<visual>/` (tokens `<TOKEN_NAME>`) | `report-visuals` |
-| ferramenta | `SKILL.md` + `scripts/` (Python, só biblioteca padrão) + `tests/` | `report-inspector`, `report-layout`, `report-docs`, `pbip-lifecycle`, `table-usage` |
+| ferramenta | `SKILL.md` + `scripts/` (Python, só biblioteca padrão) + `tests/` | `report-inspector`, `report-layout`, `report-mockup`, `report-docs`, `pbip-lifecycle`, `table-usage` |
 | camada | `SKILL.md` curto apontando para a convenção da camada | `semantic-model`, `power-query` |
 
 - **Visual novo:** `references/<visual>.md` + `templates/<visual>/` + uma linha na tabela de

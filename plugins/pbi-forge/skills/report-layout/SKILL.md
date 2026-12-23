@@ -42,7 +42,8 @@ visuais previstos**.
 O método de layout por SVG de fundo é uma **técnica opcional**, para quando o cliente entrega o
 design em Figma; o que o arquivo esconde e as receitas de edição estão em
 `${CLAUDE_PLUGIN_ROOT}/skills/report-layout/references/figma-svg-background.md`. Sem design em SVG,
-posicione por grade e valide no Desktop.
+gere o fundo com `pbi-forge:report-mockup` ou
+posicione por grade, e valide no Desktop.
 
 ---
 

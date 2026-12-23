@@ -17,6 +17,7 @@ convenções e as ferramentas.
 | `pbi-forge:semantic-model` | TMDL: tabelas, colunas, relacionamentos, medidas DAX, RLS; provas e validação de modelo |
 | `pbi-forge:report-inspector` | leitura e auditoria do relatório e do modelo (não altera arquivos) |
 | `pbi-forge:report-layout` | páginas, fundo (SVG do Figma), posição, grupos, ícones; relatório novo a partir do template |
+| `pbi-forge:report-mockup` | mockup e fundo de página a partir de uma spec, antes de o relatório existir |
 | `pbi-forge:report-visuals` | criação e estilo de cada visual (30 tipos) com o tema |
 | `pbi-forge:report-docs` | documentação em Markdown do relatório, em etapas com gate humano e validação em 3 camadas |
 | `pbi-forge:pbip-lifecycle` | `logicalId`, rename, clone, promoção, git integration, modos de entrega, template replicável |

@@ -1,5 +1,5 @@
 # Plugin pbi-forge — núcleo de regras (Power BI)
-- Trabalho em Power Query, modelo, DAX, relatório PBIP/PBIR, documentação ou ciclo de vida de projeto segue as skills `pbi-forge:power-query`, `semantic-model`, `report-inspector`, `report-layout`, `report-visuals`, `report-docs`, `pbip-lifecycle` e `table-usage`. Tema: `/pbi-forge:theme-update`.
+- Trabalho em Power Query, modelo, DAX, relatório PBIP/PBIR, documentação ou ciclo de vida de projeto segue as skills `pbi-forge:power-query`, `semantic-model`, `report-inspector`, `report-layout`, `report-mockup`, `report-visuals`, `report-docs`, `pbip-lifecycle` e `table-usage`. Tema: `/pbi-forge:theme-update`.
 - Precedência: convenção do cliente (`clients/<nome>/NOTES.md`) prevalece sobre seção marcada `> **Estilo da casa**` (índice em `conventions/house-style.md`); fato da ferramenta, sem selo, não tem exceção por cliente.
 - Antes de editar arquivo de um projeto PBIP, confirmar que o Desktop não o tem aberto (ou que está salvo): o Desktop regrava o arquivo com o que tem em memória.
 - Para mudar modelo ou relatório, editar os arquivos (`.tmdl`, `visual.json`); o MCP `powerbi-modeling` é só para leitura (DAX de conferência), sem reload nem refresh.

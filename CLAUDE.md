@@ -21,7 +21,7 @@ pasta **ignorada pelo git**.
 ## Regras
 
 - **Power BI segue as skills `pbi-forge:*`** (`power-query`, `semantic-model`, `report-inspector`,
-  `report-layout`, `report-visuals`, `report-docs`, `pbip-lifecycle`, `table-usage`; tema por
+  `report-layout`, `report-mockup`, `report-visuals`, `report-docs`, `pbip-lifecycle`, `table-usage`; tema por
   `/pbi-forge:theme-update`). **Se elas não estiverem disponíveis na sessão, avise que o plugin
   precisa ser instalado** (`SETUP.md`). Skills da Microsoft vêm do plugin
   `powerbi-authoring@fabric-collection` e nunca são copiadas para cá.
