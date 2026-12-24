@@ -48,9 +48,9 @@ o resto funciona.
 
 > **Estilo da casa** — convenção do cliente, quando houver, prevalece.
 
-As cores saem do `themes/default_theme.json`. O `padrao.json` é um só para o plugin inteiro: ainda
-não há como sobrepor por cliente. Se o `NOTES.md` do cliente pede outra medida ou paleta, avisar o
-humano antes de gerar.
+As cores saem do `themes/default_theme.json`. Cliente com tema ou medidas próprias: gravar em
+`clients/<nome>/mockups/padrao.json` **só as chaves que mudam** (mesmo formato; cores do tema dele) e
+passar `--padrao <arquivo>` ao `generate_mockup.py` e ao `check_mockup.py`.
 
 - Largura de página fixa, altura livre: a página cresce conforme as linhas.
 - Uma faixa livre no topo (`topo_livre`), depois cabeçalho, depois filtros, depois as linhas.

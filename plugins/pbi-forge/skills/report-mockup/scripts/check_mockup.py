@@ -5,7 +5,7 @@ Confere o fundo gerado contra a spec. O generate_mockup.py ja chama; sozinho ser
 um fundo que foi editado depois.
 
 Uso:
-  python check_mockup.py <pagina>.spec.json <id>.fundo.svg [<id>.mockup.svg]
+  python check_mockup.py <pagina>.spec.json <id>.fundo.svg [<id>.mockup.svg] [--padrao <arquivo>]
 
 Regras (codigo de saida 1 se alguma reprovar):
   1. os blocos lidos do fundo pelo extract_svg_blocks.py sao os da spec, na mesma posicao;

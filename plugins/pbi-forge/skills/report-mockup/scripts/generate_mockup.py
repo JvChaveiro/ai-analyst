@@ -4,7 +4,7 @@
 Gera o fundo de pagina e o mockup esquematico de uma pagina de relatorio a partir de um spec.json.
 
 Uso:
-  python generate_mockup.py <pagina>.spec.json [--out <pasta>] [--png]
+  python generate_mockup.py <pagina>.spec.json [--out <pasta>] [--png] [--padrao <arquivo>]
 
 Saida, na pasta da spec (ou em --out), com o "id" da spec no nome:
   <id>.fundo.svg    tela + blocos brancos: e o arquivo que vai para o Power BI
@@ -208,6 +208,7 @@ def main():
     ap.add_argument("spec", help="arquivo .spec.json da pagina")
     ap.add_argument("--out", help="pasta de saida (padrao: a da spec)")
     ap.add_argument("--png", action="store_true", help="grava tambem o PNG do mockup")
+    ap.add_argument("--padrao", help="medidas e cores do cliente, sobre o scripts/padrao.json")
     args = ap.parse_args()
 
     with open(args.spec, encoding="utf-8") as f:

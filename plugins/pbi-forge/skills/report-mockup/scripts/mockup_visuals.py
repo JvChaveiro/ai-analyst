@@ -8,10 +8,34 @@ conteudo coube no bloco. Sem dado na spec, o desenho usa valores sinteticos fixo
 import json
 import math
 import os
+import sys
 from xml.sax.saxutils import escape
 
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "padrao.json"), encoding="utf-8") as _f:
-    STD = json.load(_f)                 # medidas e cores do padrao visual: unico arquivo a adaptar
+    STD = json.load(_f)                 # medidas e cores do padrao visual da casa
+
+
+def _override():
+    """--padrao <arquivo> (cliente): sobrepoe so as chaves presentes. E lido aqui, e retirado de
+    sys.argv, porque as medidas viram constantes ja na importacao dos scripts."""
+    for i, arg in enumerate(sys.argv):
+        if arg == "--padrao" or arg.startswith("--padrao="):
+            n = 1 if "=" in arg else 2
+            got = sys.argv[i:i + n]
+            if len(got) < n:
+                raise SystemExit("--padrao: falta o arquivo")
+            del sys.argv[i:i + n]
+            with open(got[-1].replace("--padrao=", "", 1), encoding="utf-8") as f:
+                new = json.load(f)
+            unknown = (set(new) - set(STD)) | (set(new.get("cores", {})) - set(STD["cores"]))
+            if unknown:
+                raise SystemExit("--padrao: chave desconhecida: %s" % ", ".join(sorted(unknown)))
+            STD["cores"].update(new.pop("cores", {}))
+            STD.update(new)
+            return
+
+
+_override()
 _C = STD["cores"]
 INK, MUTED, GRID, BORDER = _C["texto_forte"], _C["texto"], _C["grade"], _C["borda"]
 DATA, TAB_ON = _C["dados"], _C["aba_ativa_fundo"]
