@@ -197,7 +197,10 @@ def _columns(c, x, y, w, h, b, mode, combo=False):
                 acc += v
         c.text(bx + bw / 2, py + ph + 17, names[i], 11, anchor="middle", max_w=slot - 4)
     if combo:
-        pts = [(px + slot * (i + 0.5), py + ph * (0.35 + 0.25 * math.sin(i * 1.3))) for i in range(n)]
+        line = b.get("linha")        # valores em escala propria (eixo secundario)
+        c.need(not line or len(line) == n)
+        rel = [v / max(line) for v in line] if line else [0.65 - 0.25 * math.sin(i * 1.3) for i in range(n)]
+        pts = [(px + slot * (i + 0.5), py + ph * (1 - 0.95 * r)) for i, r in enumerate(rel[:n])]
         c.poly(pts, stroke=DATA[5])
         for p in pts:
             c.circle(p[0], p[1], 3.5, DATA[5])
@@ -205,7 +208,7 @@ def _columns(c, x, y, w, h, b, mode, combo=False):
         nm = list(series or ["Valor"])
         colors = DATA[:len(nm)]
         if combo:
-            nm, colors = nm + ["Linha"], colors + [DATA[5]]
+            nm, colors = nm + [b.get("linha_nome", "Linha")], colors + [DATA[5]]
         legend(c, px, y + h - 14, pw, nm, colors)
 
 

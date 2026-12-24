@@ -77,6 +77,7 @@ Opcionais, todos só para o mockup (sem eles, valores sintéticos):
 | `valor`, `apoio` | `cardVisual` |
 | `categorias`, `series`, `dados` | gráficos. `dados` é uma lista, ou uma lista por série |
 | `referencia` | `lineChart`: linha horizontal de meta |
+| `linha`, `linha_nome` | combinados: valores da linha (um por categoria, escala própria) e o nome na legenda |
 | `colunas`, `registros` | tabelas. Sem `registros`, preenche as linhas que cabem |
 | `campos`, `por_linha` | `slicer` |
 
